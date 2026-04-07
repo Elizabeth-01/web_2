@@ -1,0 +1,167 @@
+/* Змінні кольорів (варіант 14) */
+:root {
+    --color-primary: #FDF6EC; /* основний колір (фон шапки, footer) */
+        --color-accent: #795548; /* акцентний колір (посилання, кнопки) */
+        --color-text: #2c2c2c; /* основний текст */
+        --color-light: rgba(255,255,255,0.85); /* напівпрозорий фон блоків */
+
+   --space-sm: 0.5rem; /* маленький відступ */
+       --space-md: 1rem;   /* середній */
+       --space-lg: 2rem;   /* великий */
+}
+
+/* Базове скидання  стилів*/
+* {
+    margin: 0; /* прибирає стандартні відступи браузера */
+    padding: 0; /*заповнення */
+    box-sizing: border-box; /* ширина включає padding і border */
+}
+
+/* Фон */
+body {
+    font-family: 'PT Serif', serif;
+    background: url("фон.avif") center/cover no-repeat fixed;
+    color: var(--color-text);
+    line-height: 1.6; /* міжрядковий інтервал */
+}
+
+/* Шапка */
+header {
+    background: var(--color-primary);
+    padding: var(--space-md);
+    text-align: center;
+    border-bottom: 2px solid #ddd;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Навігація */
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--color-accent);
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    color: black;
+}
+
+nav a:focus {
+    outline: 2px solid var(--color-accent);
+}
+
+/* Основний контейнер */
+main {
+    display: flex;
+    max-width: 1200px;
+    margin: 30px auto;
+    gap: 20px;
+    padding: 0 10px;
+}
+
+/* Контент */
+article {
+    flex: 1;
+    background: var(--color-light);
+    padding: var(--space-lg);
+    border-radius: 10px;
+}
+
+/* Бокова панель */
+aside {
+    flex: 0 0 280px;
+    background: var(--color-light);
+    padding: var(--space-md);
+    border-radius: 10px;
+}
+
+/* Заголовки */
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: var(--space-md);
+}
+
+h3 {
+    margin: var(--space-md) 0;
+}
+
+/* Текст */
+p {
+    margin-bottom: var(--space-md);
+}
+
+/* Таблиця */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: var(--space-md) 0;
+}
+
+th, td {
+    border: 1px solid var(--color-accent);
+    padding: 0.6rem;
+}
+
+thead {
+    background: #eee;
+}
+
+tr:nth-child(even) {
+    background: #f7f7f7;
+}
+
+/* Кнопка */
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 0.6rem 1.2rem;
+    background: var(--color-accent);
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #5d4037;
+}
+
+.btn:focus {
+    outline: 2px solid black;
+}
+
+/* Зображення */
+.portrait {
+    width: 60%;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* Контакти */
+#section4 {
+    max-width: 900px;
+    margin: 40px auto;
+    background: var(--color-light);
+    padding: var(--space-lg);
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background: var(--color-primary);
+    padding: var(--space-md);
+    margin-top: 30px;
+}

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8"> <!--  щоб українська відображалась правильно-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Адаптивність для мобільних -->
+    <title>Бібліотека</title>
+
+
+    <link rel="stylesheet" href="style.css">
+
+
+    <link href="https://fonts.googleapis.com/css2?family=PT+Serif&display=swap" rel="stylesheet"> <!-- Підключення шрифту -->
+</head>
+
+<body>
+
+<header>
+    <h1>Онлайн-бібліотека</h1>
+
+    <nav aria-label="Головне меню">
+        <ul>
+            <li><a href="#section1">Каталог</a></li>
+            <li><a href="#section2">Жанри</a></li>
+            <li><a href="#section3">Автори</a></li>
+            <li><a href="#section4">Контакти</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <aside> <!-- Бічна панель -->
+        <h3>Новини</h3> <!-- Заголовок -->
+        <p>Нові книги щотижня 📚</p>
+
+    </aside>
+    
+    <article> <!-- Основний контент сторінки -->
+
+        <section id="section1">
+            <h2 class="catalog-title">Каталог книг</h2>
+            <h3>Опис</h3>
+            <p>
+                Наша онлайн-бібліотека — це простір для тих, хто цінує українську літературу.
+                Тут ви знайдете твори класиків та сучасних авторів.
+            </p>
+
+            <table>
+                <caption>Каталог книг</caption>
+                <thead>
+                <tr> <!-- Рядок -->
+                    <th>Автор</th> <!-- Назва стовпця -->
+                    <th>Назва</th>
+                    <th>Рік</th>
+                    <th>Жанр</th>
+                </tr>
+                </thead>
+
+                <tbody> <!-- Основна частина таблиці -->
+                <tr>
+                    <td>Тарас Шевченко</td>
+                    <td>Кобзар</td>
+                    <td>1840</td>
+                    <td>Поезія</td>
+                </tr>
+                <tr>
+                    <td>Ліна Костенко</td>
+                    <td>Маруся Чурай</td>
+                    <td>1979</td>
+                    <td>Роман</td>
+                </tr>
+                <tr>
+                    <td>Іван Франко</td>
+                    <td>Захар Беркут</td>
+                    <td>1883</td>
+                    <td>Повість</td>
+                </tr>
+                <tr>
+                    <td>Леся Українка</td>
+                    <td>Лісова пісня</td>
+                    <td>1911</td>
+                    <td>Драма</td>
+                </tr>
+                </tbody>
+            </table>
+
+            <a href="#" class="btn">Детальніше</a> <!-- Кнопка-посилання -->
+        </section>
+
+        <!-- Жанри -->
+        <section id="section2">
+            <h2>Жанри</h2>
+            <ul>
+                <li>Поезія</li>
+                <li>Драма</li>
+                <li>Роман</li>
+                <li>Повість</li>
+            </ul>
+        </section>
+
+        <!-- Автори -->
+        <section id="section3">
+            <h2>Автори</h2>
+            <ul>
+                <li>Тарас Шевченко</li>
+                <li>Леся Українка</li>
+                <li>Іван Франко</li>
+                <li>Ліна Костенко</li>
+            </ul>
+
+            <img src="Автори.png" class="portrait" alt="Автори">
+        </section>
+
+    </article>
+
+
+
+</main>
+
+<section id="section4">
+    <h2>Контакти</h2>
+    <p>Email: info@library.ua</p>
+    <p>Адреса: м. Київ, вул. Літературна, 10</p>
+    <p>Телефон: +380 (44) 123-45-67</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Онлайн-бібліотека</p>
+</footer>
+
+</body>
+</html>
